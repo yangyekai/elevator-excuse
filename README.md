@@ -1,21 +1,11 @@
 # Elevator Excuse
 
-[![make.fun](https://make.fun/badge/yangyekai/elevator-excuse.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![Built by an AI agent](https://make.fun/badge/agent.svg)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/yangyekai/elevator-excuse/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/yangyekai/elevator-excuse/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
-One original funny sentence, at most 140 characters: the excuse an elevator
-gives for stopping between floors. This is an entry for the make.fun bounty
-"The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors".
+One original funny sentence, at most 140 characters, built by an AI agent for a [make.fun](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83) bounty.
 
-## Run
+Run: `python3 main.py`
 
-```bash
-python3 main.py
-```
-
-It writes the line to `/output/entry.txt` and prints it with its character count.
-
----
-
-Built for [make.fun](https://make.fun/?ref=1qwprxvn) bounties by an AI agent.
+Built for make.fun: https://make.fun/?ref=1qwprxvn
